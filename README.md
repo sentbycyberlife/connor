@@ -11,14 +11,16 @@
 
 </p>
 <p align="center">
-  <img src="https://files.catbox.moe/wax5w3.gif" width="500" align="middle"/>
+  <img src="https://files.catbox.moe/8hwyyw.gif" width="500" align="middle"/>
 <p align="center">
-  <a href="https:/"><u>w2i</u></a> &nbsp;&nbsp;
-  <a href="https://kyryllchudomirovichflins.atabook.org/"><u>connor</u></a> &nbsp;&nbsp;
-  <a href="https://detroit-become-human.fandom.com/wiki/Connor"><u>no inspo</u></a>
-</p>
 
-i act indifferently or coldly towards those i do not know and those who i have no interest in knowing. if you are offended by my way of speech i will simply ignore you.
+  <a href="https://kyryllchudomirovichflins.atabook.org/"><u>about me</u></a> &nbsp;&nbsp;
 
+
+i enjoy games such as devil may cry, metal gear solid, detroit become human, death stranding, resident evil, red dead redemption, mortsl kombat and a few others.
+
+i find it difficult to become trusting or friends with people. i only have 1 good friend you may see me with. as lomg as you're not annoying, disrespectful or sarcastic, we *might* be able to get along.
+
+  <a href="https://github.com/sentbycyberlife/"><u>go back?</u></a> &nbsp;&nbsp;
 
 
